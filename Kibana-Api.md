@@ -1,4 +1,4 @@
-# ```POST kibana/createVisualization/:name```
+# ```POST kibana/createIndex/:name```
 * create a index pattern with name **name***
 
 # `POST kibana/createSearch/:name`
